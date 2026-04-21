@@ -72,6 +72,15 @@ function clearText() {
 }
 
 function copyText() {
-  navigator.clipboard.writeText(document.getElementById("output").innerText);
+  const text = document.getElementById("input").value;
+
+  if (!text) {
+    alert("Nothing to copy!");
+    return;
+  }
+
+  navigator.clipboard.writeText(text);
   alert("Copied!");
 }
+
+
