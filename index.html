@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bug Title Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+  <h1>🐞 Bug Title Generator</h1>
+  <p>Convert raw bug into professional QA title</p>
+
+  <textarea id="input" placeholder="Enter raw bug text..."></textarea>
+
+  <div class="buttons">
+    <button onclick="generateTitle()">Generate Title</button>
+    <button onclick="clearText()">Clear</button>
+    <button onclick="copyText()">Copy</button>
+  </div>
+
+  <div id="loader">⏳ Generating...</div>
+
+  <div id="output"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
